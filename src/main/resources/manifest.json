@@ -11,12 +11,12 @@
             "Name": "Rirpod"
         }
     ],
-    "ServerVersion": ">=0.7.6",
+    "ServerVersion": "^0.8.0",
     "Dependencies": {
         
     },
     "OptionalDependencies": {
-        "Riprod:Hexcode": "^0.10.0",
+        "Riprod:Hexcode": "^0.12.1",
         "Riprod:Patchly": "*"
     },
     "DisabledByDefault": false,

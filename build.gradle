@@ -17,7 +17,7 @@ java {
 dependencies {
     // implementation 'curse.maven:hexcode-1448311:9146849'
     // compileOnly 'curse.maven:hexcode-1448311:8748618'
-    vineImplementation files('lib/Hexcode-0.12.0.jar')
+    vineImplementation files('lib/Hexcode-0.12.1.jar')
 }
 
 
@@ -55,9 +55,10 @@ hytaleTools {
     manifestGroup = 'org.MoreMagicSpell'
     modCredits = 'Im404,Rirpod'
     patchline = 'release'
+    manifestServerVersion = project.manifestServerVersion.toString()
     modId = 'More_Magic_Spell'
     mainClass = 'org.MoreMagicSpell.MoreMagicSpell'
-    manifestOptionalDependencies='Riprod:Hexcode=^0.10.0,Riprod:Patchly=*'
+    manifestOptionalDependencies='Riprod:Hexcode=^0.12.1,Riprod:Patchly=*'
 
     injectServerJavadocsIntoSources = true
 }  
