@@ -59,10 +59,11 @@ public class PetrifySpell {
 
         // Create Pertrified Model
         Model targetModel = targetModelComponent.getModel();
-        Model stoneModel = new Model(
+        var stoneModel = new Model(
                 targetModel.getModelAssetId(),
                 targetModel.getScale(),
                 targetModel.getRandomAttachmentIds(),
+                targetModel.getConditionalAttachmentIds(),
                 targetModel.getAttachments(),
                 targetModel.getBoundingBox(),
                 targetModel.getModel(),
@@ -78,6 +79,7 @@ public class PetrifySpell {
                 targetModel.getLight(),
                 targetModel.getParticles(),
                 targetModel.getTrails(),
+                targetModel.getBlockCollisionEffects(),
                 targetModel.getPhysicsValues(),
                 targetModel.getDetailBoxes(),
                 targetModel.getPhobia(),
