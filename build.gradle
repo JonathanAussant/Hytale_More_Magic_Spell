@@ -16,8 +16,8 @@ java {
 
 dependencies {
     // implementation 'curse.maven:hexcode-1448311:9146849'
-    // compileOnly 'curse.maven:hexcode-1448311:8748618'
-    vineImplementation files('lib/Hexcode-0.12.1.jar')
+    compileOnly 'curse.maven:hexcode-1448311:10593766'
+    // vineImplementation files('lib/Hexcode-0.12.1.jar')
 }
 
 
